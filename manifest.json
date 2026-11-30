@@ -1,0 +1,12 @@
+{
+ "model": "belay-1",
+ "version": "0.2.0-rc1",
+ "labels": "belay-labels/1",
+ "files": {
+  "calibration.json": "4e7091bebd6919574a8c2b029ea3998f2319c3269cb2f46aafa4d8bd1948952d",
+  "labels.json": "421ab4321af758f2a04a888dbc3d205e6c49f4fdec79eff50997f25fca0f34b1",
+  "model.onnx": "1272e1f585951e7db2ecadfed0c3e915b8404ad32f66eb3d7a01cb3d979a3ab1",
+  "tokenizer.json": "758f83d60d516c8fed614a49be5540891df0ae17671b2d98a6b89d396ef33345",
+  "tokenizer_config.json": "41e849d8fec2b398a4152dd1836098ffb6cbbe03f8a36db4312e2899b925989e"
+ }
+}
